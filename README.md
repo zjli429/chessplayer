@@ -31,7 +31,7 @@ The program asks for a **mode** at startup:
 - `1`  Human vs. Human
 - `2`  Human vs. Computer
 
-## Human vs. Human
+### Human vs. Human
 
 Enter `1`, then players take turns entering moves as a **four-digit number**
 `aabb`, where `aa` is the starting cell and `bb` is the ending cell
@@ -41,7 +41,7 @@ Board symbols: `#` = blue, `O` = red, `.` = empty.
 Blue (`#`) moves first. Invalid inputs are rejected with a message and
 you'll be asked to re-enter.
 
-## Human vs. Computer
+### Human vs. Computer
 
 Enter `2`, then choose who goes first:
 
@@ -51,7 +51,7 @@ Enter `2`, then choose who goes first:
 The computer picks its own moves; the human enters moves the same way as
 above.
 
-## Winning
+### Winning
 
 Fill all six cells of the opponent's corner camp with your pieces to win.
 After 200 total moves with no winner, the game is a draw.
